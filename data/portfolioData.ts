@@ -27,6 +27,15 @@ export const projectsData = [
   },
   {
     id: 2,
+    title: "Madrasa Management System",
+    description: "Madrasa Management System is a Next.js, TypeScript, Tailwind CSS, and Supabase-based web application designed to manage madrasa profiles, students, teachers, attendance, payroll, student dues, and monthly external expenses with real-time summaries, filtering, and due-settlement workflows.",
+    tech: ["Next.js (App Router) & React", "TypeScript", "Tailwind CSS", "Supabase", "Google Authentication", "Lucide React"],
+    liveUrl: "https://ecommerce-amar-shop-pearl.vercel.app/",
+    githubUrl: "https://github.com/jubayerislamxubo",
+    image: "/images/madrasa.webp", // public/images ফোল্ডারে এই নামে ছবি রাখলে আলাদা দেখাবে
+  },
+  {
+    id: 3,
     title: "IronPulse",
     description: "A comprehensive fitness and gym management platform built to streamline workouts and user tracking.",
     tech: ["React", "Next.js", "Tailwind CSS", "MongoDB"],
@@ -35,7 +44,7 @@ export const projectsData = [
     image: "/images/ir.jpg",
   },
   {
-    id: 3,
+    id: 4,
     title: "LibroVault",
     description: "A full-stack web application showcasing interactive UI elements and backend integration.",
     tech: ["React", "Node.js", "Express", "MongoDB"],
