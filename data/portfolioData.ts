@@ -23,11 +23,11 @@ export const projectsData = [
     tech: ["React", "Next.js", "Tailwind CSS", "MongoDB & Mongoose", "Google Authentication", "NextAuth.js"],
     liveUrl: "https://ecommerce-amar-shop-pearl.vercel.app/",
     githubUrl: "https://github.com/jubayerislamxubo",
-    image: "/images/j.png", // public/images ফোল্ডারে এই নামে ছবি রাখলে আলাদা দেখাবে
+    image: "/images/j.png", 
   },
   {
     id: 2,
-    title: "Madrasa Management System",
+    title: "Madrasa Management",
     description: "Madrasa Management System is a Next.js, TypeScript, Tailwind CSS, and Supabase-based web application designed to manage madrasa profiles, students, teachers, attendance, payroll, student dues, and monthly external expenses with real-time summaries, filtering, and due-settlement workflows.",
     tech: ["Next.js (App Router) & React", "TypeScript", "Tailwind CSS", "Supabase", "Google Authentication", "Lucide React"],
     liveUrl: "https://madrasa-management.mdjubayerislamjubo60.workers.dev/",
