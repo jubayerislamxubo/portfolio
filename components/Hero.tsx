@@ -17,7 +17,7 @@ export default function Hero() {
           </div>
 
           <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-white tracking-tight leading-tight break-words">
-            Hi, I&apos;m <span className="text-cyan-400">{personalInfo.name}</span>
+            Hi, I&apos;m <br /> <span className="text-cyan-400">{personalInfo.name}</span>
           </h1>
 
           <p className="text-lg sm:text-xl md:text-2xl font-bold text-green-300">
