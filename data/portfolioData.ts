@@ -25,8 +25,17 @@ export const projectsData = [
     githubUrl: "https://github.com/jubayerislamxubo",
     image: "/images/j.png", 
   },
-  {
+   {
     id: 2,
+    title: "3D-Webdesign",
+    description: "this is a next-gen, 60 FPS 3D Spatial Web & Interactive Digital Showroom built with Next.js, Three.js, WebGL, and GLSL. It brings real-time GPU shaders, 360° virtual rooms, an interactive 3D CAD product configurator, architectural visualizations, a 3D satellite Earth globe, and a WebGL arcade arena together into one seamless experience across all devices.",
+    tech: ["React", "Next.js", "Tailwind CSS", "MongoDB & Mongoose", "Google Authentication", "NextAuth.js"],
+    liveUrl: "https://3d-webdesign-ruby.vercel.app/",
+    githubUrl: "https://github.com/jubayerislamxubo",
+    image: "/js.png", 
+  },
+  {
+    id: 3,
     title: "Madrasa Management",
     description: "Madrasa Management System is a Next.js, TypeScript, Tailwind CSS, and Supabase-based web application designed to manage madrasa profiles, students, teachers, attendance, payroll, student dues, and monthly external expenses with real-time summaries, filtering, and due-settlement workflows.",
     tech: ["Next.js (App Router) & React", "TypeScript", "Tailwind CSS", "Supabase", "Google Authentication", "Lucide React"],
@@ -35,7 +44,7 @@ export const projectsData = [
     image: "/images/madrasa.webp", // public/images ফোল্ডারে এই নামে ছবি রাখলে আলাদা দেখাবে
   },
   {
-    id: 3,
+    id: 4,
     title: "IronPulse",
     description: "A comprehensive fitness and gym management platform built to streamline workouts and user tracking.",
     tech: ["React", "Next.js", "Tailwind CSS", "MongoDB"],
@@ -44,7 +53,7 @@ export const projectsData = [
     image: "/images/ir.jpg",
   },
   {
-    id: 4,
+    id: 5,
     title: "LibroVault",
     description: "A full-stack web application showcasing interactive UI elements and backend integration.",
     tech: ["React", "Node.js", "Express", "MongoDB"],
